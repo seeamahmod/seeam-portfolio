@@ -30,7 +30,7 @@ export function Process() {
     <section ref={section} id="process" className="process" data-nav="wall" data-section="04">
       <div className="process-stage">
         <div className="process-head">
-          <h2 data-split>How we work</h2>
+          <h2 data-split>How I work</h2>
           <p>A focused MVP takes 7 to 14 days.</p>
         </div>
         <ol className="steps">

@@ -73,7 +73,10 @@ export function Work() {
         <ul className="projects">
           {projects.map((project, i) => (
             <li key={project.title} className={`project ${i === active ? "is-active" : i < active ? "is-past" : ""}`}>
-              <img src={project.image} width={1760} height={1320} loading="lazy" decoding="async" alt={`Screens of the ${project.title} design`} />
+              {/* A bigger target for the mouse. The button below is the link for keyboards and screen readers. */}
+              <a className="project-screen" href={project.link.href} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true">
+                <img src={project.image} width={1760} height={1320} loading="lazy" decoding="async" alt={`Screens of the ${project.title} design`} />
+              </a>
               <h3 className="giant">
                 <span>{project.title}</span>
               </h3>

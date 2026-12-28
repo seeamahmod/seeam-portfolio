@@ -165,9 +165,11 @@
     background: radial-gradient(70vw 60svh at 50% 78%, #1d0c05, transparent), var(--night);
   }
   .fx .work-title { position: absolute; z-index: 2; inset: 50% var(--edge) auto; translate: 0 -50%; display: flex; justify-content: center; gap: 0.18em; font-size: min(20.5vw, 58svh); }
+  /* Giant type is wider than it looks. It must never catch a click meant for a link. */
+  .fx .work-title, .fx .project h3 { pointer-events: none; }
   .fx .projects { display: block; margin: 0; }
   .fx .project { position: absolute; inset: 0; pointer-events: none; }
-  .fx .project.is-active { pointer-events: auto; }
+  .fx .project.is-active :is(.project-screen, .project-side > *) { pointer-events: auto; }
   .fx .project img { position: absolute; top: 11svh; left: 50%; translate: -50% 0; width: min(81svh, 86vw); opacity: 0; transition: opacity 0.5s; }
   .fx .no-scene .is-active img, .fx .work.no-scene .is-active img { opacity: 1; }
   .fx .project h3 { position: absolute; inset: auto var(--edge) var(--foot); margin: 0; font-size: var(--size); text-align: center; }
@@ -218,12 +220,14 @@
     background: radial-gradient(46vw 70svh at 78% 50%, #3a1204, transparent), var(--night);
   }
   .fx .services h2 { position: absolute; top: 84px; left: var(--edge); }
-  .fx .services-list { position: absolute; inset: auto var(--edge) 28px; --text-room: clamp(160px, 11vw, 270px); display: block; margin: 0; padding-bottom: calc(var(--text-room) + 30px); }
-  .fx .services h3 { width: max-content; font-size: min(9.6vw, (100svh - 350px) / 3.7); }
+  .fx .services-list { position: absolute; inset: auto var(--edge) 28px; --text: clamp(18px, min(1.35vw, 2.7svh), 32px); --text-room: calc(var(--text) * 7 + 12px); display: block; margin: 0; padding-bottom: calc(var(--text-room) + 30px); }
+  .fx .services h3 { width: max-content; font-size: min(9.6vw, (100svh - 216px - var(--text-room)) / 3.7); }
   .fx .services h3 button { color: rgb(255 255 255 / 0.4); transition: color 0.5s, transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
   .fx .services h3 button:hover { color: rgb(255 255 255 / 0.75); }
   .fx .is-active h3 button { color: #fff; transform: translateX(0.16em); }
-  .fx .service-text { position: absolute; left: 0; bottom: 0; height: var(--text-room); width: min(30em, 46vw); margin: 0; opacity: 0; visibility: hidden; transform: translateY(20px); transition: opacity 0.2s, visibility 0.2s, transform 0.2s; }
+  .fx .service-text { position: absolute; left: 0; bottom: 0; height: var(--text-room); width: min(var(--text) * 34, 46vw); max-width: none; margin: 0; opacity: 0; visibility: hidden; transform: translateY(20px); transition: opacity 0.2s, visibility 0.2s, transform 0.2s; }
+  .fx .service-text p { font-size: var(--text); }
+  .fx .service-text .service-items { font-size: max(16px, var(--text) * 0.86); }
   .fx .is-active .service-text { opacity: 1; visibility: visible; transform: none; transition: opacity 0.6s 0.15s, transform 0.9s 0.15s cubic-bezier(0.16, 1, 0.3, 1); }
   @media (max-aspect-ratio: 105/100) {
     .fx .services-stage { background: radial-gradient(90vw 36svh at 50% 27%, #3a1204, transparent), var(--night); }
@@ -231,12 +235,12 @@
     .fx .services-list { bottom: 20px; }
     .fx .services h3 { font-size: min(15vw, 8.4svh); }
     .fx .service-text { width: 100%; }
-    .service-text p { font-size: 18px; }
+    .fx .services-list { --text: 18px; --text-room: 160px; }
   }
   @media (width < 600px) {
-    .fx .services-list { padding-bottom: 176px; }
-    .service-text .service-items { margin-top: 8px; font-size: 16px; }
-    .fx .service-text { height: 160px; }
+    .fx .services-list { padding-bottom: 192px; }
+    .fx .service-text .service-items { margin-top: 8px; font-size: 16px; }
+    .fx .service-text { height: 176px; }
   }
 
   /* ---------- About ---------- */

@@ -7,7 +7,6 @@ export const links = {
   dribbble: "https://dribbble.com/seeamahmod",
   behance: "https://www.behance.net/seeamahmod",
   github: "https://github.com/seeamahmod",
-  zynexlab: "https://zynexlab.org",
 };
 
 export const nav = [
@@ -46,7 +45,7 @@ export const services = [
 
 export const facts = [
   { value: "4", label: "years designing products" },
-  { value: "100+", label: "projects shipped with ZynexLab" },
+  { value: "100+", label: "projects shipped" },
   { value: "25+", label: "builds live on my GitHub" },
 ];
 
@@ -58,7 +57,7 @@ export const steps = [
 ];
 
 export const jobs = [
-  { place: "ZynexLab", role: "Founder and design engineer", when: "June 2023 to now", body: "My own design engineering agency. We take SaaS products and websites from first idea to live code." },
+  { place: "ZynexLab", role: "Founder and design engineer", when: "June 2023 to now", body: "I started it to take SaaS products and websites from first idea to live code." },
   { place: "WellDev", role: "UX and UI designer", when: "April 2026 to now", body: "Full-time at a custom software and app development company in Dhaka." },
   { place: "Ovious.Studio", role: "UI/UX designer", when: "October 2025 to March 2026", body: "Digital products for the clients of a design agency, from first wireframe to final interface." },
   { place: "Backbencher Studio", role: "UI/UX designer", when: "July 2024 to August 2025", body: "SaaS products, websites and branding at a digital design agency." },

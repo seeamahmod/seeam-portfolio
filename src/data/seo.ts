@@ -24,7 +24,6 @@ export const pages = [
         name: "Seeam Ahmod",
         jobTitle: "Product designer and design engineer",
         address: { "@type": "PostalAddress", addressLocality: "Dhaka", addressCountry: "BD" },
-        worksFor: { "@type": "Organization", name: "ZynexLab", url: links.zynexlab },
         sameAs: [links.linkedin, links.dribbble, links.behance, links.github],
       },
     ],
